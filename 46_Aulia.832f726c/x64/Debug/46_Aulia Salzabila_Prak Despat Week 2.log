@@ -1,0 +1,25 @@
+﻿  InputGenerator.cpp
+  main.cpp
+C:\Users\Lia\source\repos\46_Aulia Salzabila_Prak Despat Week 2\RunState.h(10,3): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'InputGenerator.cpp')
+  
+C:\Users\Lia\source\repos\46_Aulia Salzabila_Prak Despat Week 2\RunState.h(10,3): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'main.cpp')
+  
+  RewardRule.cpp
+C:\Users\Lia\source\repos\46_Aulia Salzabila_Prak Despat Week 2\RunState.h(10,3): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'RewardRule.cpp')
+  
+  RunSession.cpp
+C:\Users\Lia\source\repos\46_Aulia Salzabila_Prak Despat Week 2\RunState.h(10,3): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'RunSession.cpp')
+  
+  ScoringRule.cpp
+C:\Users\Lia\source\repos\46_Aulia Salzabila_Prak Despat Week 2\RunState.h(10,3): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'ScoringRule.cpp')
+  
+  ShopSystem.cpp
+C:\Users\Lia\source\repos\46_Aulia Salzabila_Prak Despat Week 2\RunState.h(10,3): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'ShopSystem.cpp')
+  
+  Generating Code...

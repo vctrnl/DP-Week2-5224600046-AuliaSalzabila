@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\InputGenerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:InputGenerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IInputGenerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:IInputGenerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IRewardRule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:IRewardRule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IScoringRule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:IScoringRule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RewardRule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:RewardRule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunSession.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:RunSession.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:RunState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ScoringRule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:ScoringRule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\InputGenerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:InputGenerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ShopSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:ShopSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\TurnInput.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:TurnInput.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RewardRule.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:RewardRule.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunSession.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:RunSession.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ScoringRule.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:ScoringRule.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ShopSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{832F726C-6E40-4ABC-BA58-EAAA2C4E5231}|46_Aulia Salzabila_Prak Despat Week 2.vcxproj|solutionrelative:ShopSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 321,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RewardRule.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RewardRule.h",
+              "RelativeDocumentMoniker": "RewardRule.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RewardRule.h",
+              "RelativeToolTip": "RewardRule.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:07:33.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IScoringRule.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IScoringRule.h",
+              "RelativeDocumentMoniker": "IScoringRule.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IScoringRule.h",
+              "RelativeToolTip": "IScoringRule.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:05:03.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRewardRule.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IRewardRule.h",
+              "RelativeDocumentMoniker": "IRewardRule.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IRewardRule.h",
+              "RelativeToolTip": "IRewardRule.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:07:13.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IInputGenerator.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IInputGenerator.h",
+              "RelativeDocumentMoniker": "IInputGenerator.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\IInputGenerator.h",
+              "RelativeToolTip": "IInputGenerator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:00:58.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InputGenerator.cpp",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\InputGenerator.cpp",
+              "RelativeDocumentMoniker": "InputGenerator.cpp",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\InputGenerator.cpp",
+              "RelativeToolTip": "InputGenerator.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T12:02:19.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\main.cpp*",
+              "RelativeToolTip": "main.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T12:09:57.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RunSession.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunSession.h",
+              "RelativeDocumentMoniker": "RunSession.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunSession.h",
+              "RelativeToolTip": "RunSession.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:09:34.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RunState.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunState.h",
+              "RelativeDocumentMoniker": "RunState.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunState.h",
+              "RelativeToolTip": "RunState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:00:18.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ScoringRule.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ScoringRule.h",
+              "RelativeDocumentMoniker": "ScoringRule.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ScoringRule.h",
+              "RelativeToolTip": "ScoringRule.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:05:23.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InputGenerator.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\InputGenerator.h",
+              "RelativeDocumentMoniker": "InputGenerator.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\InputGenerator.h",
+              "RelativeToolTip": "InputGenerator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:01:52.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShopSystem.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ShopSystem.h",
+              "RelativeDocumentMoniker": "ShopSystem.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ShopSystem.h",
+              "RelativeToolTip": "ShopSystem.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:08:44.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TurnInput.h",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\TurnInput.h",
+              "RelativeDocumentMoniker": "TurnInput.h",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\TurnInput.h",
+              "RelativeToolTip": "TurnInput.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:00:36.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RewardRule.cpp",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RewardRule.cpp",
+              "RelativeDocumentMoniker": "RewardRule.cpp",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RewardRule.cpp",
+              "RelativeToolTip": "RewardRule.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T12:07:57.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RunSession.cpp",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunSession.cpp",
+              "RelativeDocumentMoniker": "RunSession.cpp",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\RunSession.cpp",
+              "RelativeToolTip": "RunSession.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T12:09:11.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ScoringRule.cpp",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ScoringRule.cpp",
+              "RelativeDocumentMoniker": "ScoringRule.cpp",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ScoringRule.cpp",
+              "RelativeToolTip": "ScoringRule.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T12:06:42.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ShopSystem.cpp",
+              "DocumentMoniker": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ShopSystem.cpp",
+              "RelativeDocumentMoniker": "ShopSystem.cpp",
+              "ToolTip": "C:\\Users\\Lia\\source\\repos\\46_Aulia Salzabila_Prak Despat Week 2\\ShopSystem.cpp",
+              "RelativeToolTip": "ShopSystem.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T12:08:54.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
