@@ -7,4 +7,4 @@ struct RunState {
 
     // Mutable gameplay state
     int scoreBonus = 0;
-};#pragma once
+};

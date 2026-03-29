@@ -19,9 +19,11 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="BonusRewardRule.h" />
     <ClInclude Include="IInputGenerator.h" />
     <ClInclude Include="IRewardRule.h" />
     <ClInclude Include="IScoringRule.h" />
+    <ClInclude Include="RandomInputGenerator.h" />
     <ClInclude Include="RewardRule.h" />
     <ClInclude Include="RunSession.h" />
     <ClInclude Include="RunState.h" />
@@ -31,8 +33,10 @@
     <ClInclude Include="TurnInput.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="BonusRewardRule.cpp" />
     <ClCompile Include="InputGenerator.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="RandomInputGenerator.cpp" />
     <ClCompile Include="RewardRule.cpp" />
     <ClCompile Include="RunSession.cpp" />
     <ClCompile Include="ScoringRule.cpp" />
